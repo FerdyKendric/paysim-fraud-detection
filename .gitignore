@@ -1,0 +1,23 @@
+# Donnees brutes et fichiers temporaires
+data/*.csv
+data/*.zip
+data/*.parquet
+data/*.delta/
+*.csv
+*.zip
+*.parquet
+
+# Artefacts et checkpoints Spark/MLflow
+mlruns/
+mlartifacts/
+artifacts/
+checkpoints/
+spark-warehouse/
+metastore_db/
+
+# Notebooks locaux et caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
